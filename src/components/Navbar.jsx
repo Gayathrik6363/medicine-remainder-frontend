@@ -29,3 +29,4 @@ export default function Navbar({ theme, setTheme }) {
     </div>
   )
 }
+

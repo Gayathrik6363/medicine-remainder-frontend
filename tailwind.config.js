@@ -4,3 +4,4 @@
   theme: { extend: {} },
   plugins: [],
 };
+
